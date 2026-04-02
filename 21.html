@@ -1,0 +1,214 @@
+<html>
+    <head>
+        <title>Experiment No 21</title>
+    </head>
+    <style>
+          body
+          {
+            background: linear-gradient(to right, #accedb, #d5b0d3);
+             background-size: 700% 700% 700%;
+            color: rgba(0, 0, 0, 0.966);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+       }
+          .form-container
+          {
+            background : linear-gradient(to bottom,#e9e7e7, #ada9a9);
+            margin-top: 5%;
+            height: 80%;
+            width: 500px;
+            border-radius: 15px;
+            padding: 15px;
+            border: 1px solid rgb(87, 85, 85);
+            margin-right: auto;
+            margin-left: auto;
+            transition: transform 0.3s ease;
+          }
+        .form-container:hover
+        {
+            transform: scale(1.05);
+            box-shadow: 0PX 6PX 20PX rgba(0,0,0,0.3);
+        }
+           
+          h2
+          {
+           text-align: center;
+           margin-bottom: 30px; 
+           transition: all 0.8s ease;
+          }
+
+          h2:hover
+          {
+            transform: scale(1.1);
+            text-shadow:4px 2px 3px #6c6969;
+          }
+
+          input
+          {
+            border: none;
+            margin-bottom: 25px;
+            border-bottom: 1px solid rgb(215, 212, 212);
+            background: transparent;
+            width: 100%;
+            padding-bottom: 10px;
+            box-sizing: border-box;
+            align-items: center;
+              color: #383838;
+          }
+          ::placeholder
+        {
+         text-align: left;
+         color: #1e1d1d;
+        }
+        .container-row
+        {
+            display: flex;
+            gap: 10px;
+            align-items:center ;
+             color: #424242;
+        }
+        .container-row input[type="radio"]
+        {
+            margin: 0;
+            vertical-align: middle;
+            transform:translateY(2px);
+            overflow: hidden;
+        }
+        .container-row input[type="checkbox"]
+        {
+            margin: 0;
+            vertical-align: middle;
+            transform:translateY(2px);
+        }
+        select{
+            background-color: #CCC;
+            width: 100%;
+            padding: 8px;
+            margin-top: 10px;
+            border-radius: 10px;
+            
+        }
+        textarea
+        {
+             width: 100%;
+            padding: 8px;
+            border:none;
+            border-bottom: 1px solid rgb(215,212,212);
+            background: transparent;
+            box-sizing: border-box;
+            color: #1c1c1c;
+        }
+        label
+        {
+            display: block;
+            gap: 20PX;
+             color: #575757;
+        }
+        button
+        {
+  
+        border-radius: 12px;
+        padding: 8px;
+        background-color: #676868dd;
+        font-size: 16px;
+        border: none;
+        cursor: pointer;
+         margin-left: auto;
+       margin-right: auto;
+        }
+        .button_row
+        {
+            display: flex;
+          gap: 10px;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+          
+    </style>
+    <body>
+        <center><h3>Experiment No 21</h3</center>
+            <hr>
+            <br><br>
+        <div class="form-container">
+    <h2>Student Registration</h2>
+    <form>
+        <label><input type="text" placeholder="Enter your full name" required></label>
+        <label><input type="tel" placeholder="Enter your mobile number" required></label>
+        <label><input type="email" placeholder="Enter your email" required></label>
+        <label><input type="date" placeholder="" required></label>
+
+<div class="container-row">
+Gender:
+<input type="radio" id="male" name="male" value="Male">
+<label for="Male">Male</label>
+
+<input type="radio" id="female" name="female" value="Female">
+<label for="Male">Female</label>
+
+<input type="radio" id="others" name="others" value="Others">
+<label for="Male">Others</label>
+</div>
+ <br><br>
+<label>Select your blood group:</label>
+<select id="bloodgroup" name="bloodgroup" required>
+
+    <option value=disables selection hidden></option>
+<option>A+</option>
+<option>A-</option>
+<option>B+</option>
+<option>B-</option>
+<option>AB+</option>
+<option>AB-</option>
+<option>O+</option>
+<option>O-</option>
+</select>
+<br><br>
+
+<label>Select your Department:</label>
+<select id="department" name="department" required>
+ <option value=disables selection hidden></option>
+<option>CM</option>
+<option>IT</option>
+<option>EJ</option>
+<optio>ME</option>
+<option>ENTC</option>
+<option>CIVIL</option>
+</select>
+<br><br><br>
+
+<div class="container-row">
+Course:
+<input type="checkbox" id="c" name="c" value="C">
+<label for="C">C</label>
+
+<input type="checkbox" id="c++" name="C++" value="C++">
+<label for="C++">C++</label>
+
+<input type="checkbox" id="JAVA" name="Java" value="JAVA">
+<label for="JAVA">JAVA</label>
+
+<input type="checkbox" id="HTML" name="HTML" value="HTML">
+<label for="HTML">HTML</label>
+</div>
+
+<br><br>
+<textarea id="address" name="address" placeholder="Enter your full address" required></textarea>
+<br><br>
+<div class="button_row">
+<button type="sunbmit">Register</button>
+<button type="Reset">Reset</button>
+</form>
+
+</div>
+        </div>
+        <script>
+            function showMSG()
+            {
+                alert('Registrartion successfull');
+            }
+        </script>
+    </body>
+</html
